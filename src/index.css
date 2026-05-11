@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@600&display=swap');
+
+:root {
+  --bg-main: #4a775b;
+  --bg-dark: #3f6b52;
+  --bg-darker: #2c4c3b;
+  --bg-darkest: #1e3629;
+  --text-main: #ffffff;
+  --text-subtle: #a1c2af;
+  --border: #2c4c3b;
+  --accent: #ffcc66;
+  --accent-bg: rgba(255, 204, 102, 0.1);
+  --shadow: rgba(0, 0, 0, 0.2) 0 4px 12px;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #5c9371 0%, var(--bg-main) 40%, var(--bg-darkest) 100%);
+  background-attachment: fixed;
+  color: var(--text-main);
+  font-family: system-ui, sans-serif;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
